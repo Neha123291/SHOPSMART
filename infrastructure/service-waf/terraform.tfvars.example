@@ -1,0 +1,15 @@
+aws_region = "us-east-1"
+env        = "dev"
+
+waf_name   = "shopsmart-waf"
+
+// CloudFront Distribution ID from the frontend service outputs
+cloudfront_distribution_id = "YOUR_CLOUDFRONT_DISTRIBUTION_ID"
+
+// Rate limiting configuration to prevent abuse
+login_rate_limit   = 100  // Allow 100 requests per 5 minutes per IP for login and registration endpoints
+general_rate_limit = 2000 // Allow 2000 requests per 5 minutes per IP for all other API endpoints
+
+// How long to keep logs in CloudWatch
+log_retention_days = 30
+

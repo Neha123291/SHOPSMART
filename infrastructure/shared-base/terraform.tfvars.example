@@ -1,0 +1,3 @@
+aws_region = "us-east-1"
+jwt_secret = "YOUR_SECURE_JWT_SECRET_KEY_HERE"
+

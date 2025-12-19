@@ -1,0 +1,7 @@
+aws_region           = "us-east-1"
+lambda_role_arn      = "arn:aws:iam::YOUR_ACCOUNT_ID:role/shopsmart-lambda-role"
+products_table_name  = "ShopSmart-Products"
+alert_email          = "your-email@example.com"
+low_stock_threshold  = 20
+check_schedule       = "rate(1 hour)"
+

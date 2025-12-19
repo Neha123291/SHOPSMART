@@ -1,0 +1,17 @@
+aws_region = "us-east-1"
+project_name = "shopsmart"
+environment = "dev"
+
+// API Gateway endpoints that CloudFront will route requests to
+auth_api_endpoint     = "https://YOUR_AUTH_API_ID.execute-api.us-east-1.amazonaws.com"
+products_api_endpoint = "https://YOUR_PRODUCTS_API_ID.execute-api.us-east-1.amazonaws.com"
+orders_api_endpoint   = "https://YOUR_ORDERS_API_ID.execute-api.us-east-1.amazonaws.com"
+feedback_api_endpoint = "https://YOUR_FEEDBACK_API_ID.execute-api.us-east-1.amazonaws.com"
+
+// Secret header value that CloudFront sends to API Gateway to verify requests are coming from CloudFront
+// This prevents direct access to API Gateway, ensuring all traffic goes through WAF and CloudFront
+cloudfront_origin_secret = "shopsmart-cloudfront-verify-YOUR_ACCOUNT_ID"
+
+// WAF Web ACL ARN with CLOUDFRONT scope to protect the CloudFront distribution
+waf_web_acl_arn = "arn:aws:wafv2:us-east-1:YOUR_ACCOUNT_ID:global/webacl/shopsmart-waf/YOUR_WAF_ID"
+

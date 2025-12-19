@@ -1,0 +1,47 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfplan.*
+.terraform/
+.terraform.lock.hcl
+
+# Terraform variable files with sensitive data
+**/terraform.tfvars
+!**/terraform.tfvars.example
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+*.zip
+dist/
+build/
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Frontend build
+shopsmart-frontend/dist/
+
+# Backup files
+*.bak
+*.backup
+

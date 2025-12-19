@@ -1,0 +1,7 @@
+aws_region                = "us-east-1"
+lambda_role_arn           = "arn:aws:iam::YOUR_ACCOUNT_ID:role/shopsmart-lambda-role"
+feedback_table_name        = "ShopSmart-Feedback"
+orders_table_name          = "ShopSmart-Orders"
+jwt_secret_parameter_name  = "/shopsmart/jwt-secret"
+waf_web_acl_arn           = ""
+
