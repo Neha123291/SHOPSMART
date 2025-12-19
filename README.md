@@ -560,7 +560,6 @@ This project is created for educational purposes.
 **Neha Karmakar**
 - Dalhousie University
 - Master of Computer Science
-- Advanced Cloud Computing (Winter 2025)
 
 ---
 

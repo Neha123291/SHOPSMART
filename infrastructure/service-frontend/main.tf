@@ -322,7 +322,7 @@ resource "aws_cloudfront_distribution" "frontend_distribution" {
 
   viewer_certificate {
     cloudfront_default_certificate = true
-    // When you have a custom domain, you can use an ACM certificate here instead
+    
   }
 
   // Associate WAF Web ACL 
